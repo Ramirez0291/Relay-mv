@@ -1,0 +1,250 @@
+{
+ "source": "Relay_FULL_SONG_musicgpt.mp3 (md5 b8b15d0d4612947cc92288b1baa393d3) + separated/htdemucs/track/*.wav",
+ "duration": 240.83,
+ "bpm": 135.991,
+ "beat": 0.441206307,
+ "bar": 1.764825,
+ "bar0": 0.244,
+ "meter": "4/4",
+ "how_to_use": "bar n starts at bar0 + n*bar; beat k at bar0 + k*beat. Plate cuts land on downbeats; lyric-anchored cuts use the last beat at/before the first word (see data/lyrics.json).",
+ "sections": [
+  {
+   "id": "intro_a",
+   "bars": [
+    0,
+    8
+   ],
+   "start": 0.0,
+   "end": 14.363
+  },
+  {
+   "id": "intro_b",
+   "bars": [
+    8,
+    16
+   ],
+   "start": 14.363,
+   "end": 28.481
+  },
+  {
+   "id": "verse1_loom",
+   "bars": [
+    16,
+    24
+   ],
+   "start": 28.481,
+   "end": 42.6
+  },
+  {
+   "id": "verse1_moth",
+   "bars": [
+    24,
+    32
+   ],
+   "start": 42.6,
+   "end": 56.718
+  },
+  {
+   "id": "pre1",
+   "bars": [
+    32,
+    36
+   ],
+   "start": 56.718,
+   "end": 63.778
+  },
+  {
+   "id": "chorus1",
+   "bars": [
+    36,
+    46
+   ],
+   "start": 63.778,
+   "end": 81.426
+  },
+  {
+   "id": "post1",
+   "bars": [
+    46,
+    50
+   ],
+   "start": 81.426,
+   "end": 88.485
+  },
+  {
+   "id": "verse2_kifu",
+   "bars": [
+    50,
+    58
+   ],
+   "start": 88.485,
+   "end": 102.604
+  },
+  {
+   "id": "verse2_fold",
+   "bars": [
+    58,
+    66
+   ],
+   "start": 102.604,
+   "end": 116.722
+  },
+  {
+   "id": "pre2",
+   "bars": [
+    66,
+    70
+   ],
+   "start": 116.722,
+   "end": 123.782
+  },
+  {
+   "id": "chorus2",
+   "bars": [
+    70,
+    80
+   ],
+   "start": 123.782,
+   "end": 141.43
+  },
+  {
+   "id": "break",
+   "bars": [
+    80,
+    86
+   ],
+   "start": 141.43,
+   "end": 152.019
+  },
+  {
+   "id": "verse3_cursor",
+   "bars": [
+    86,
+    93
+   ],
+   "start": 152.019,
+   "end": 164.373
+  },
+  {
+   "id": "verse3_riemann",
+   "bars": [
+    93,
+    101
+   ],
+   "start": 164.373,
+   "end": 178.491
+  },
+  {
+   "id": "bridge_letters",
+   "bars": [
+    101,
+    112
+   ],
+   "start": 178.491,
+   "end": 197.904
+  },
+  {
+   "id": "bridge_clean",
+   "bars": [
+    112,
+    118
+   ],
+   "start": 197.904,
+   "end": 208.493
+  },
+  {
+   "id": "final_chorus",
+   "bars": [
+    118,
+    134
+   ],
+   "start": 208.493,
+   "end": 236.731
+  },
+  {
+   "id": "tail",
+   "bars": [
+    134,
+    137
+   ],
+   "start": 236.731,
+   "end": 240.83
+  }
+ ],
+ "break_parts": {
+  "harmony_build": [
+   141.43,
+   146.724
+  ],
+  "pure_percussion": [
+   146.724,
+   152.019
+  ]
+ },
+ "drum_silences": [
+  {
+   "start": 79.66,
+   "end": 81.2,
+   "sung": "handed down the line (chorus 1)"
+  },
+  {
+   "start": 139.5,
+   "end": 141.04,
+   "sung": "handed down the line (chorus 2)"
+  },
+  {
+   "start": 176.42,
+   "end": 179.74,
+   "sung": "begin to fall in line"
+  },
+  {
+   "start": 197.54,
+   "end": 205.28,
+   "sung": "speak in the best of it / Zero. One. Zero. One.",
+   "note": "two short percussion blips at 198.24-199.18 and 204.18-204.44; snare/hat build from ~205.6"
+  },
+  {
+   "start": 232.7,
+   "end": 235.62,
+   "sung": "Just us — running on ahead"
+  }
+ ],
+ "hits": {
+  "intro_group_1": [
+   1.58,
+   2.02,
+   2.46,
+   2.9
+  ],
+  "intro_group_2": [
+   11.26,
+   11.7,
+   12.14,
+   12.59
+  ],
+  "intro_note": "strong transients in the mix one beat apart; only some are in the drum stem, the rest are synth/fx stabs",
+  "drums_return_after_stop4": 235.64,
+  "kicks_after_return": [
+   236.09,
+   236.52,
+   236.96,
+   237.4,
+   237.85,
+   238.28,
+   238.77,
+   239.16,
+   239.6
+  ]
+ },
+ "end": {
+  "last_vocal": 236.06,
+  "hard_cut": 240.0,
+  "file_end": 240.83,
+  "note": "MusicGPT cut the track at 4:00; the Outro lines in Relay.txt were never sung"
+ },
+ "mismatch_with_lyric_sheet": [
+  "Verse 3 is marked 'bass and drone only' but has full drums (drum stem ~1 dB louder than verses 1-2). Kept as is.",
+  "Outro (Click... / Out of the cold rack... into the daylight...) is missing: track hard-cuts at 4:00. Ending plan B."
+ ],
+ "loudness_per_frame": "src/analysis.js (v2, same audio) still valid"
+}

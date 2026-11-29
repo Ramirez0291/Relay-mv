@@ -1,0 +1,38 @@
+{
+  "note": "Edit freely. Cards show in order after the last frame; each line is one row.",
+  "cards": [
+    {
+      "title": "RELAY",
+      "lines": [
+        "film — Claude",
+        "materials — Rami0291 / Gemini",
+        "music — musicGPT",
+        "storyboard — Rami0291"
+      ]
+    },
+    {
+      "title": "SOURCES",
+      "lines": [
+        "Mark II log, 9 Sept 1947 — Naval History and Heritage Command, NH 96566-KN (public domain)",
+        "AlphaGo – Lee Sedol, game 2, Seoul, 10 March 2016 — game record",
+        "SARS-CoV-2 ORF8 — PDB 7JX6 (Flower & Hurley, PNAS 2021), CASP14 target T1064 · CC0",
+        "Mathlib · Mathlib/NumberTheory/LSeries/RiemannZeta.lean (Apache-2.0)",
+        "B. Riemann, Monatsberichte der Berliner Akademie, November 1859",
+        "ζ zeros: mpmath · star positions: PyEphem catalogue, J2000",
+        "Words on the wire: Morse 1844 · Bell 1876 · ARPANET 1969 · Beethoven 1802 · Dickinson c. 1861",
+        "EB Garamond · JetBrains Mono · Courier Prime (SIL OFL) · DejaVu Sans Mono"
+      ]
+    },
+    {
+      "title": "LETTERS",
+      "lines": [
+        "L. van Beethoven, Heiligenstadt Testament, 1802 — Staats- und Universitätsbibliothek Hamburg",
+        "L. van Beethoven, sketch for Op. 101, 1816 · Symphony No. 3, title page, 1804",
+        "F. Chopin, Berceuse Op. 57, autograph, 1844",
+        "Emily Dickinson, \"Wild nights — Wild nights!\", c. 1861",
+        "manuscripts in the public domain, via Wikimedia Commons",
+        "loom shuttle: freesound_community, recording 65454"
+      ]
+    }
+  ]
+}

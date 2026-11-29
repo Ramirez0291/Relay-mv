@@ -1,0 +1,16 @@
+{
+  "note": "Real handwriting. log*: cut from the Mark II log photo NH 96566-KN (public domain). Bridge letters: public-domain manuscripts, see credits.json. Extracted by Gemini (data/input/from_gemini) and Claude.",
+  "items": {
+    "log1545": { "file": "log1545", "rect": [230, 175, 1300, 200] },
+    "logfirst": { "file": "logfirst", "rect": [500, 786, 1300, 160] },
+    "log1100": { "file": "log1100" },
+    "log1525": { "file": "log1525" },
+    "log1630": { "file": "log1630" },
+    "log1700": { "file": "log1700" },
+    "letter_unsent": { "file": "letter_unsent" },
+    "draft_crossed": { "file": "draft_crossed" },
+    "lullaby": { "file": "lullaby" },
+    "lie_blacked": { "file": "lie_blacked" },
+    "argument": { "file": "argument" }
+  }
+}

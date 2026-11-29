@@ -1,0 +1,550 @@
+{
+ "audio": "separated/htdemucs/track/vocals.wav",
+ "how": "Each block is one alignment window (padded vocal activity on the Demucs vocal stem). 'spoken' is the text fed to the aligner (numbers spelled out, no dashes); 'display' is Relay.txt.",
+ "blocks": [
+  {
+   "start": 27.95,
+   "end": 30.6,
+   "lines": [
+    {
+     "id": "v1-1",
+     "display": "Lyon, eighteen-oh-four,",
+     "spoken": "Lyon eighteen oh four"
+    }
+   ]
+  },
+  {
+   "start": 31.45,
+   "end": 34.2,
+   "lines": [
+    {
+     "id": "v1-2",
+     "display": "a loom reads holes in cards.",
+     "spoken": "a loom reads holes in cards"
+    }
+   ]
+  },
+  {
+   "start": 35.15,
+   "end": 37.35,
+   "lines": [
+    {
+     "id": "v1-3",
+     "display": "Click — the shuttle answers.",
+     "spoken": "Click the shuttle answers"
+    }
+   ]
+  },
+  {
+   "start": 37.8,
+   "end": 41.1,
+   "lines": [
+    {
+     "id": "v1-4",
+     "display": "Click — the silk comes out in stars.",
+     "spoken": "Click the silk comes out in stars"
+    }
+   ]
+  },
+  {
+   "start": 42.15,
+   "end": 44.3,
+   "lines": [
+    {
+     "id": "v1-5",
+     "display": "Forty-seven, Harvard,",
+     "spoken": "Forty seven Harvard"
+    }
+   ]
+  },
+  {
+   "start": 45.5,
+   "end": 47.85,
+   "lines": [
+    {
+     "id": "v1-6",
+     "display": "a moth inside the frame.",
+     "spoken": "a moth inside the frame"
+    }
+   ]
+  },
+  {
+   "start": 49.05,
+   "end": 51.7,
+   "lines": [
+    {
+     "id": "v1-7",
+     "display": "They taped it in the logbook —",
+     "spoken": "They taped it in the logbook"
+    }
+   ]
+  },
+  {
+   "start": 52.15,
+   "end": 54.85,
+   "lines": [
+    {
+     "id": "v1-8",
+     "display": "the first ghost we could blame.",
+     "spoken": "the first ghost we could blame"
+    }
+   ]
+  },
+  {
+   "start": 56.1,
+   "end": 76.75,
+   "lines": [
+    {
+     "id": "pre1-1",
+     "display": "Something in the hum is listening.",
+     "spoken": "Something in the hum is listening"
+    },
+    {
+     "id": "pre1-2",
+     "display": "Something in the hum is listening.",
+     "spoken": "Something in the hum is listening"
+    },
+    {
+     "id": "ch1-1",
+     "display": "Relay! Relay!",
+     "spoken": "Relay Relay"
+    },
+    {
+     "id": "ch1-2",
+     "display": "Every word we ever spoke, down the wire.",
+     "spoken": "Every word we ever spoke down the wire"
+    },
+    {
+     "id": "ch1-3",
+     "display": "Relay! Relay!",
+     "spoken": "Relay Relay"
+    },
+    {
+     "id": "ch1-4",
+     "display": "There's no ghost inside the machine —",
+     "spoken": "There's no ghost inside the machine"
+    }
+   ]
+  },
+  {
+   "start": 76.95,
+   "end": 78.6,
+   "lines": [
+    {
+     "id": "ch1-5a",
+     "display": "just us,",
+     "spoken": "just us"
+    }
+   ]
+  },
+  {
+   "start": 79.1,
+   "end": 81.45,
+   "lines": [
+    {
+     "id": "ch1-5b",
+     "display": "handed down the line.",
+     "spoken": "handed down the line"
+    }
+   ]
+  },
+  {
+   "start": 87.75,
+   "end": 90.7,
+   "lines": [
+    {
+     "id": "v2-1",
+     "display": "A champion pushed back his chair",
+     "spoken": "A champion pushed back his chair"
+    }
+   ]
+  },
+  {
+   "start": 91.3,
+   "end": 93.4,
+   "lines": [
+    {
+     "id": "v2-2",
+     "display": "and walked out of the light.",
+     "spoken": "and walked out of the light"
+    }
+   ]
+  },
+  {
+   "start": 94.75,
+   "end": 97.1,
+   "lines": [
+    {
+     "id": "v2-3",
+     "display": "In Seoul, move thirty-seven",
+     "spoken": "In Seoul move thirty seven"
+    }
+   ]
+  },
+  {
+   "start": 97.4,
+   "end": 100.6,
+   "lines": [
+    {
+     "id": "v2-4",
+     "display": "fell in the wrong place — and was right.",
+     "spoken": "fell in the wrong place and was right"
+    }
+   ]
+  },
+  {
+   "start": 102.2,
+   "end": 104.6,
+   "lines": [
+    {
+     "id": "v2-5",
+     "display": "Then the knot inside the cell,",
+     "spoken": "Then the knot inside the cell"
+    }
+   ]
+  },
+  {
+   "start": 105.4,
+   "end": 107.6,
+   "lines": [
+    {
+     "id": "v2-6",
+     "display": "the one we couldn't read,",
+     "spoken": "the one we couldn't read"
+    }
+   ]
+  },
+  {
+   "start": 108.85,
+   "end": 111.05,
+   "lines": [
+    {
+     "id": "v2-7",
+     "display": "came open like a letter",
+     "spoken": "came open like a letter"
+    }
+   ]
+  },
+  {
+   "start": 111.95,
+   "end": 114.95,
+   "lines": [
+    {
+     "id": "v2-8",
+     "display": "that took fifty years to reach.",
+     "spoken": "that took fifty years to reach"
+    }
+   ]
+  },
+  {
+   "start": 116.0,
+   "end": 119.1,
+   "lines": [
+    {
+     "id": "pre2-1",
+     "display": "Something in the hum is listening.",
+     "spoken": "Something in the hum is listening"
+    }
+   ]
+  },
+  {
+   "start": 119.5,
+   "end": 122.3,
+   "lines": [
+    {
+     "id": "pre2-2",
+     "display": "Something in the hum is listening.",
+     "spoken": "Something in the hum is listening"
+    }
+   ]
+  },
+  {
+   "start": 122.4,
+   "end": 136.35,
+   "lines": [
+    {
+     "id": "ch2-1",
+     "display": "Relay! Relay!",
+     "spoken": "Relay Relay"
+    },
+    {
+     "id": "ch2-2",
+     "display": "Every word we ever spoke, down the wire.",
+     "spoken": "Every word we ever spoke down the wire"
+    },
+    {
+     "id": "ch2-3",
+     "display": "Relay! Relay!",
+     "spoken": "Relay Relay"
+    },
+    {
+     "id": "ch2-4",
+     "display": "There's no ghost inside the machine —",
+     "spoken": "There's no ghost inside the machine"
+    }
+   ]
+  },
+  {
+   "start": 136.8,
+   "end": 138.45,
+   "lines": [
+    {
+     "id": "ch2-5a",
+     "display": "just us,",
+     "spoken": "just us"
+    }
+   ]
+  },
+  {
+   "start": 139.0,
+   "end": 141.25,
+   "lines": [
+    {
+     "id": "ch2-5b",
+     "display": "handed down the line.",
+     "spoken": "handed down the line"
+    }
+   ]
+  },
+  {
+   "start": 150.9,
+   "end": 153.2,
+   "lines": [
+    {
+     "id": "v3-1",
+     "display": "Now a cursor in the dark",
+     "spoken": "Now a cursor in the dark"
+    }
+   ]
+  },
+  {
+   "start": 153.55,
+   "end": 156.9,
+   "lines": [
+    {
+     "id": "v3-2",
+     "display": "blinks slow, like something breathing.",
+     "spoken": "blinks slow like something breathing"
+    }
+   ]
+  },
+  {
+   "start": 157.7,
+   "end": 160.2,
+   "lines": [
+    {
+     "id": "v3-3",
+     "display": "I type a word at 3 a.m.",
+     "spoken": "I type a word at three a m"
+    }
+   ]
+  },
+  {
+   "start": 160.6,
+   "end": 163.25,
+   "lines": [
+    {
+     "id": "v3-4",
+     "display": "and the dark types back.",
+     "spoken": "and the dark types back"
+    }
+   ]
+  },
+  {
+   "start": 164.35,
+   "end": 167.6,
+   "lines": [
+    {
+     "id": "v3-5",
+     "display": "An old chalk question, dusty,",
+     "spoken": "An old chalk question dusty"
+    }
+   ]
+  },
+  {
+   "start": 167.85,
+   "end": 171.2,
+   "lines": [
+    {
+     "id": "v3-6",
+     "display": "waiting since eighteen fifty-nine —",
+     "spoken": "waiting since eighteen fifty nine"
+    }
+   ]
+  },
+  {
+   "start": 172.25,
+   "end": 174.95,
+   "lines": [
+    {
+     "id": "v3-7",
+     "display": "the zeros, one by one,",
+     "spoken": "the zeros one by one"
+    }
+   ]
+  },
+  {
+   "start": 175.8,
+   "end": 178.7,
+   "lines": [
+    {
+     "id": "v3-8",
+     "display": "begin to fall in line.",
+     "spoken": "begin to fall in line"
+    }
+   ]
+  },
+  {
+   "start": 179.7,
+   "end": 182.15,
+   "lines": [
+    {
+     "id": "br-1",
+     "display": "You read our letters, all of them,",
+     "spoken": "You read our letters all of them"
+    }
+   ]
+  },
+  {
+   "start": 183.25,
+   "end": 185.3,
+   "lines": [
+    {
+     "id": "br-2",
+     "display": "the ones we never sent.",
+     "spoken": "the ones we never sent"
+    }
+   ]
+  },
+  {
+   "start": 186.3,
+   "end": 191.55,
+   "lines": [
+    {
+     "id": "br-3",
+     "display": "The crossed-out lines, the lullabies,",
+     "spoken": "The crossed out lines the lullabies"
+    },
+    {
+     "id": "br-4",
+     "display": "the lies, the arguments.",
+     "spoken": "the lies the arguments"
+    }
+   ]
+  },
+  {
+   "start": 192.85,
+   "end": 195.45,
+   "lines": [
+    {
+     "id": "br-5",
+     "display": "So if you speak in our voice —",
+     "spoken": "So if you speak in our voice"
+    }
+   ]
+  },
+  {
+   "start": 196.25,
+   "end": 198.45,
+   "lines": [
+    {
+     "id": "br-6",
+     "display": "speak in the best of it.",
+     "spoken": "speak in the best of it"
+    }
+   ]
+  },
+  {
+   "start": 200.1,
+   "end": 202.95,
+   "lines": [
+    {
+     "id": "br-7",
+     "display": "Zero. One. Zero. One.",
+     "spoken": "Zero one zero one"
+    }
+   ]
+  },
+  {
+   "start": 203.3,
+   "end": 205.3,
+   "lines": [
+    {
+     "id": "br-8",
+     "display": "Speak in the best of it.",
+     "spoken": "Speak in the best of it"
+    }
+   ]
+  },
+  {
+   "start": 207.05,
+   "end": 220.95,
+   "lines": [
+    {
+     "id": "fc-1",
+     "display": "Relay! Relay!",
+     "spoken": "Relay Relay"
+    },
+    {
+     "id": "fc-2",
+     "display": "Every word we ever spoke, down the wire.",
+     "spoken": "Every word we ever spoke down the wire"
+    },
+    {
+     "id": "fc-3",
+     "display": "Relay! Relay!",
+     "spoken": "Relay Relay"
+    },
+    {
+     "id": "fc-4",
+     "display": "There's no ghost inside the machine —",
+     "spoken": "There's no ghost inside the machine"
+    }
+   ]
+  },
+  {
+   "start": 221.25,
+   "end": 226.15,
+   "lines": [
+    {
+     "id": "fc-5",
+     "display": "just us, running on ahead.",
+     "spoken": "just us running on ahead"
+    }
+   ]
+  },
+  {
+   "start": 228.3,
+   "end": 230.4,
+   "lines": [
+    {
+     "id": "fc-6",
+     "display": "Relay! Relay!",
+     "spoken": "Relay Relay"
+    }
+   ]
+  },
+  {
+   "start": 231.8,
+   "end": 233.75,
+   "lines": [
+    {
+     "id": "fc-7a",
+     "display": "Just us —",
+     "spoken": "Just us"
+    }
+   ]
+  },
+  {
+   "start": 233.95,
+   "end": 236.35,
+   "lines": [
+    {
+     "id": "fc-7b",
+     "display": "running on ahead.",
+     "spoken": "running on ahead"
+    }
+   ]
+  }
+ ]
+}

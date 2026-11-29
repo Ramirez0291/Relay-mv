@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RELAY — v3</title>
+<style>
+  @font-face { font-family: "EB Garamond"; font-weight: 400; src: url(fonts/EBGaramond-400.woff2) format("woff2"); }
+  @font-face { font-family: "EB Garamond"; font-weight: 400; font-style: italic; src: url(fonts/EBGaramond-400i.woff2) format("woff2"); }
+  @font-face { font-family: "EB Garamond"; font-weight: 500; src: url(fonts/EBGaramond-500.woff2) format("woff2"); }
+  @font-face { font-family: "Courier Prime"; font-weight: 400; src: url(fonts/CourierPrime-400.woff2) format("woff2"); }
+  @font-face { font-family: "Courier Prime"; font-weight: 700; src: url(fonts/CourierPrime-700.woff2) format("woff2"); }
+  @font-face { font-family: "JetBrains Mono"; font-weight: 400; src: url(fonts/JetBrainsMono-400.woff2) format("woff2"); }
+  @font-face { font-family: "JetBrains Mono"; font-weight: 700; src: url(fonts/JetBrainsMono-700.woff2) format("woff2"); }
+  /* DejaVu Sans Mono subset: ∀ ∃ ℂ ℕ ≠ ¬ ζ → ½ … for the Lean line */
+  @font-face { font-family: "MathFallback"; src: url(fonts/MathFallback.woff2) format("woff2"); }
+  html, body { margin: 0; height: 100%; background: #000; color: #777; font: 12px "Courier Prime", monospace; overflow: hidden; }
+  #film { display: block; width: 100vw; height: 56.25vw; max-height: calc(100vh - 22px); max-width: calc((100vh - 22px) * 16 / 9); margin: 0 auto; background: #000; }
+  #hud { position: fixed; left: 8px; bottom: 4px; white-space: pre; }
+  body.render #hud { display: none; }
+  body.render #film { width: auto; height: auto; max-width: none; max-height: none; }
+</style>
+</head>
+<body>
+<canvas id="film"></canvas>
+<div id="hud">loading…</div>
+<script>if (location.search.includes('render')) document.body.classList.add('render');</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

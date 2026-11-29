@@ -1,0 +1,13 @@
+{
+  "name": "relay-mv",
+  "private": true,
+  "description": "Relay · 接力 — a deterministic Canvas 2D music video",
+  "scripts": {
+    "serve": "npx --yes serve film",
+    "stills": "node tools/film.cjs stills",
+    "render": "node tools/film.cjs render --out dist/Relay_v3_1080p60.mp4"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.1"
+  }
+}
